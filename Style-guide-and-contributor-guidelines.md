@@ -30,6 +30,8 @@ import pandas as pd
 ```
 </details>
 
+**Naming is extremely important.** Use plural for lists (e.g. `traces = [scatter]`) and singular with optional numbering for sole items (e.g. `trace1 = scatter`).
+
 At least for now, modules in the top level of the app should probably not be modified. For other modules, there are docstrings with a few more words on whether work is encouraged in those modules. Do note:  **Any and every contribution is welcome**; those modules are just marked as such to notify beginners to be cautious, they merely mark areas where we think improvements are needed - and easy to implement.  **If you want to contribute but don't know where to start, find issues marked with `good first issue`.**  If you have some standalone code that works but don't know where that fits into the project, open an issue or a pull request. A few examples:
 - Stylistic elements (UI/UX, CSS, themes, graph coloring)
 - API integrations, data gathering & handling
