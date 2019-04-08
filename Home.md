@@ -7,7 +7,7 @@ If you're just passing by, take a look at the [README file](https://github.com/K
 People:
 - [Vaso Tsichli](https://github.com/vikitsich), R2D2 (aka Lead Project Manager; handles boring paperwork and stuff, teaching newbies), 
 - [Me](https://github.com/KMouratidis), Darth Vader (aka Lead Software Engineer; converts coffee/tea and pizza into code)
-- [George Katrilakas](https://github.com/gkatrilakas), Stormtrooper (aka Junior Engineer; general code stuff)
+- [George Katrilakas](https://github.com/gkatrilakas), Stormtrooper (aka Junior Engineer; general code stuff, also provides beer)
 - [Chris Timamopoulos](https://github.com/ctim27), Stormtrooper (aka Junior Engineer; general code stuff, also provides coffee)
 
 For business inquiries, contact anyone but me, unless you want new features/code. 
